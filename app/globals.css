@@ -3,25 +3,32 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --bg: #FDF7EF;
+  --card: #FFFFFF;
+  --text: #2D1F11;
+  --dim: #6B5440;
+  --border: #E5D6C0;
+  --primary: #B5703A;
+  --primary-light: #F5E6D5;
+  --teal: #4D8FA3;
+  --teal-light: #D8EEF5;
+  --positive: #4A7C5F;
+  --positive-light: #D8EDE4;
+  --alert: #C07538;
+  --alert-light: #FAEBD7;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+.bubble-sistema {
+  @apply bg-white border border-stone-200 text-stone-700 rounded-2xl rounded-tl-sm px-4 py-3 max-w-sm text-sm leading-relaxed shadow-sm;
+}
+
+.bubble-usuario {
+  @apply bg-amber-700 text-white rounded-2xl rounded-tr-sm px-4 py-3 max-w-sm text-sm leading-relaxed ml-auto;
 }
